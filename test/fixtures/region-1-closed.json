@@ -1,0 +1,56 @@
+{
+  "id": "avalanche-1-center",
+  "properties": {
+    "callsign": "Avalanche Risk: Tongariro",
+    "center": [
+      170.1,
+      -43.6,
+      0
+    ],
+    "extensions": {
+      "avalanche": {
+        "_attributes": {
+          "version": "1",
+          "regionId": "1",
+          "region": "Tongariro",
+          "level": "0",
+          "issued": "2026-12-01T01:46:17.000Z",
+          "expired": true,
+          "validHours": "24",
+          "url": "https://www.avalanche.net.nz/region/1",
+          "expires": "2026-12-02T01:46:17.000Z"
+        },
+        "summary": {
+          "_text": "Avalanche forecasting for the Tongariro region has ended for the 2026 season. Although avalanche forecasting has concluded, practising general avalanche safety and awareness is essential for anyone venturing into the backcountry.\n\nThank you for supporting the NZ Avalanche Advisory!"
+        },
+        "band": [
+          {
+            "_attributes": {
+              "rating": "-3",
+              "name": "High Alpine",
+              "min": "2300",
+              "description": "Insufficient information the forecasting centre is currently closed."
+            }
+          },
+          {
+            "_attributes": {
+              "rating": "-3",
+              "name": "Alpine",
+              "min": "1800",
+              "max": "2300",
+              "description": "Insufficient information the forecasting centre is currently closed."
+            }
+          },
+          {
+            "_attributes": {
+              "rating": "-3",
+              "name": "Sub Alpine",
+              "max": "1800",
+              "description": "Insufficient information the forecasting centre is currently closed."
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+cloudtak-plugin-avalanche
+
+This plugin is licensed under the GNU Affero General Public License v3.0 only. See LICENSE.
+
+The plugin imports the plugin API of the CloudTAK app (@tak-ps/cloudtak, which the app resolves to
+app/plugin.ts) and the app's own UI libraries, and it is compiled into the CloudTAK web bundle, so the
+built CloudTAK web bundle that includes it is a combined work under AGPL-3.0.
+
+Not affiliated
+The avalanche forecasts are those of the NZ Avalanche Advisory (https://www.avalanche.net.nz/). This project
+is not affiliated with, endorsed by or sponsored by the NZ Avalanche Advisory, the Mountain Safety Council
+or the TAK Product Center. It shows data that etl-avalanche takes from the website, and the tab names its
+source and links to the full forecast. The plugin does not call the website itself. The forecasts are
+information for planning and are no substitute for avalanche training or for judgement on the slope.
+
+Artwork
+This repository contains no artwork taken from the website. The ridge, the rose and the badges are drawn
+by the plugin, and the icons are from @tabler/icons-vue.
+
+Third-party material
+The plugin uses icons from @tabler/icons-vue (MIT, https://tabler.io/icons), which is a dependency of
+the CloudTAK app and is not bundled in this repository.

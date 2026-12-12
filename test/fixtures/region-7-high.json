@@ -1,0 +1,124 @@
+{
+  "id": "avalanche-7-center",
+  "properties": {
+    "callsign": "Avalanche Risk: Aoraki/Mt Cook",
+    "center": [
+      170.1,
+      -43.6,
+      0
+    ],
+    "extensions": {
+      "avalanche": {
+        "_attributes": {
+          "version": "1",
+          "regionId": "7",
+          "region": "Aoraki/Mt Cook",
+          "level": "4",
+          "issued": "2026-12-11T05:16:36.000Z",
+          "expired": false,
+          "validHours": "48",
+          "url": "https://www.avalanche.net.nz/region/7",
+          "expires": "2026-12-13T05:16:36.000Z",
+          "confidence": "Low"
+        },
+        "summary": {
+          "_text": "Heavy snow for the last 2 days on the divide has increased the storm slab hazard, tapering to the east. Not a time for backcountry travel with a High avalanche hazard."
+        },
+        "band": [
+          {
+            "_attributes": {
+              "rating": "4",
+              "name": "High Alpine",
+              "min": "2000",
+              "description": "Very dangerous avalanche conditions. Travel in avalanche terrain not recommended."
+            }
+          },
+          {
+            "_attributes": {
+              "rating": "3",
+              "name": "Alpine",
+              "min": "1500",
+              "max": "2000",
+              "description": "Dangerous avalanche conditions. Careful snowpack evaluation, cautious route-finding and conservative decision-making essential."
+            }
+          },
+          {
+            "_attributes": {
+              "rating": "-2",
+              "name": "Sub Alpine",
+              "max": "1500",
+              "description": "Insufficient snow."
+            }
+          }
+        ],
+        "problem": [
+          {
+            "_attributes": {
+              "allDay": true,
+              "priority": "Primary",
+              "character": "Storm Slab",
+              "trend": "Increasing",
+              "likelihood": "4",
+              "size": "2",
+              "aspectsHighAlpine": "n,ne,e,se,s,sw,w,nw",
+              "aspectsAlpine": "n,ne,e,se,s"
+            },
+            "_text": "200cm of new snow has fallen in the last 48hrs to 2000m with gale winds. Expect a number of storm shears. Not a time for backcountry travel until its had time to settle."
+          },
+          {
+            "_attributes": {
+              "allDay": false,
+              "priority": "Secondary",
+              "character": "Loose Wet",
+              "trend": "Increasing",
+              "likelihood": "3",
+              "size": "2",
+              "start": "11:00",
+              "end": "16:00",
+              "aspectsHighAlpine": "n,ne,w,nw",
+              "aspectsAlpine": "n,ne,w,nw"
+            },
+            "_text": "As the sun comes out tomorrow, expect the loose wet hazard to increase on sunny/solar aspects."
+          }
+        ],
+        "reason": [
+          {
+            "_text": "We are uncertain due to a limited number of field observations."
+          },
+          {
+            "_text": "We are uncertain about forecast snowfall amounts."
+          },
+          {
+            "_text": "We are uncertain due to variable freezing levels."
+          }
+        ],
+        "info": [
+          {
+            "_attributes": {
+              "title": "Recent Avalanche Activity"
+            },
+            "_text": "Limits observations in the last week due storm conditions\n\nPlease report any observations you see to the public observations section of the website."
+          },
+          {
+            "_attributes": {
+              "title": "Current Snowpack Conditions"
+            },
+            "_text": "200+mm of of rain has fallen at Mt Cook village in the last 48hrs. The freezing level has been around 2000m for most of today but is starting to rise now. Over the last week 500+mm of rain has fallen. The snowpack has seen a lot of rain with the freezing level over 2500m for the earlier part of the week. Higher elevations will have seen snow but also lots of wind. East of the Divide the snowpack is rapidly melting, with coverage retreating to larger, deeper snowfields or glaciers at upper elevations or on shady aspects. Below 2000m, limited snow exists."
+          },
+          {
+            "_attributes": {
+              "title": "Mountain Weather"
+            },
+            "_text": "A few morning showers, clearing and becoming mainly fine in the afternoon. Winds Westerly gale 70 km/h, easing to southwesterly 35 km/h in the afternoon. Freezing level 1700 metres, lowering to 1300 metres before dawn."
+          },
+          {
+            "_attributes": {
+              "title": "Sliding Danger"
+            },
+            "_text": "An ice axe and crampons are recommended for safe travel on snow in spring conditions."
+          }
+        ]
+      }
+    }
+  }
+}

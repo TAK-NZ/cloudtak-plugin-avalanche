@@ -1,0 +1,13 @@
+{
+  "name": "cloudtak-plugin-avalanche",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "CloudTAK plugin: an Avalanche tab on the page of a NZ Avalanche Advisory region, with the danger by elevation, the avalanche problems, the confidence and the conditions",
+  "license": "AGPL-3.0-only",
+  "main": "index.ts",
+  "scripts": {
+    "lint": "cd ../.. && npx eslint --config eslint.config.js plugins/cloudtak-plugin-avalanche",
+    "check": "cd ../.. && npx vue-tsc",
+    "test": "cd ../.. && npx vitest run plugins/cloudtak-plugin-avalanche"
+  }
+}
