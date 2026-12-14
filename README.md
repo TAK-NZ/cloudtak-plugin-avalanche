@@ -55,7 +55,7 @@ All text is plain text: the ETL takes the markup out of what the forecasters wri
 
 ## Requirements
 
-The [TAK-NZ CloudTAK fork](https://github.com/TAK-NZ/CloudTAK). Without the pieces below the plugin still loads, and each missing piece means there is no tab to show.
+The [TAK-NZ CloudTAK fork](https://github.com/TAK-NZ/CloudTAK). Without the pieces below the plugin still loads, and each missing piece means there is no tab to show. The times of a forecast (when it was issued and until when it is valid) are shown by the app's time formatter (`api.time`), in the time zone and on the clock of the user's settings, with the zone named; a CloudTAK without it shows them in the time zone of the device.
 
 * **Marker tabs** (`cotTabs`) add the tab to a marker's page. A CloudTAK without them gets no tab.
 * **The `avalanche` element reaches the browser** as `properties.extensions.avalanche`, which needs `avalanche` in the fork's `EXTENSION_ELEMENTS`. Without it no marker has a tab.
