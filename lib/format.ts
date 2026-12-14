@@ -1,5 +1,11 @@
-/** `Fri 11 Dec, 18:16`, in the time zone of the viewer unless one is given */
+import { hostTime } from './hostTime.ts';
+/**
+ * A time and its zone. In the time zone and on the clock of the settings of the app (`2026-12-11 18:16 NZDT`) unless a time
+ * zone is given, and, in a CloudTAK that has no such settings, as `Fri 11 Dec, 18:16` in the time zone of the viewer
+ */
 export function formatWhen(ms: number, timeZone?: string): string {
+    const app = timeZone === undefined ? hostTime(ms, 'full') : undefined;
+    if (app !== undefined) return app;
     const parts = new Intl.DateTimeFormat(undefined, {
         timeZone,
         weekday: 'short',
