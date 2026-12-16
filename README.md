@@ -2,7 +2,7 @@
 
 CloudTAK plugin that adds an **Avalanche** tab to the page of a region of the [NZ Avalanche Advisory](https://www.avalanche.net.nz/). The tab shows what the website shows: the danger by elevation band, the avalanche problems with the aspects they affect, how far the forecasters trust the forecast, and the conditions they describe.
 
-The markers come from [etl-avalanche](https://github.com/TAK-NZ/etl-avalanche). The plugin reads the forecast from a structured detail element that the ETL adds to the icon point of each region, so it does not parse the marker's remarks.
+The markers come from [etl-avalanche](https://github.com/TAK-NZ/etl-avalanche). The plugin reads the forecast from a structured detail element that the ETL adds to the icon point and the polygon of each region, so it does not parse the marker's remarks.
 
 ## What it does
 
@@ -20,7 +20,7 @@ Likelihood and size are drawn on five steps. The forecasts give a number (likeli
 
 ## The `avalanche` detail element
 
-The ETL adds one element to the CoT of the icon point of each region, which CloudTAK carries as `properties.extensions.avalanche` (the fork's `EXTENSION_ELEMENTS` list in `api/common/detail-extensions.ts` names it). ATAK ignores a detail element it does not know. The invisible polygon marker does not have it. Version 1:
+The ETL adds one element to the CoT of both the icon point and the polygon marker of each region, so the tab shows whichever is selected, which CloudTAK carries as `properties.extensions.avalanche` (the fork's `EXTENSION_ELEMENTS` list in `api/common/detail-extensions.ts` names it). ATAK ignores a detail element it does not know. Version 1:
 
 ```xml
 <avalanche version="1" regionId="7" region="Aoraki/Mt Cook" level="4" issued="2026-12-11T05:16:36.000Z"

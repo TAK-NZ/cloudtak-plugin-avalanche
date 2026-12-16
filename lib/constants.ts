@@ -1,7 +1,7 @@
 /** The tab on a marker's page, and so its part of the URL: /cot/<uid>/avalanche */
 export const TAB_KEY = 'avalanche';
 
-/** The detail element etl-avalanche adds to the icon point of a region, which the API carries as `properties.extensions.avalanche` */
+/** The detail element etl-avalanche adds to the icon point and the polygon marker of a region, which the API carries as `properties.extensions.avalanche` */
 export const ELEMENT = 'avalanche';
 
 /** The version of the element this plugin reads */
